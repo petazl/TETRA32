@@ -1,0 +1,30 @@
+ADD:   { opcode: 0x01, operation: "Add two registers and write the sum to the destination register." }
+SUB:   { opcode: 0x02, operation: "Subtract the second source register from the first and write the difference." }
+ADDI:  { opcode: 0x03, operation: "Add a constant to a register and write the sum." }
+MUL:   { opcode: 0x04, operation: "Multiply two registers and write the low 32 bits of the product." }
+DIV:   { opcode: 0x05, operation: "Divide two registers as signed integers and write the quotient." }
+DIVU:  { opcode: 0x06, operation: "Divide two registers as unsigned integers and write the quotient." }
+AND:   { opcode: 0x08, operation: "Combine two registers with bitwise AND." }
+OR:    { opcode: 0x09, operation: "Combine two registers with bitwise OR." }
+XOR:   { opcode: 0x0A, operation: "Combine two registers with bitwise XOR." }
+LSL:   { opcode: 0x0B, operation: "Shift a register's bits left, filling with zeros." }
+LSR:   { opcode: 0x0C, operation: "Shift a register's bits right, filling with zeros." }
+ASR:   { opcode: 0x0D, operation: "Shift a register's bits right, extending the sign bit." }
+LUI:   { opcode: 0x10, operation: "Load a constant into the upper half of a register and clear the lower half." }
+ORI:   { opcode: 0x11, operation: "Combine a register and a constant with bitwise OR." }
+LDB:   { opcode: 0x18, operation: "Load a byte from memory into a register." }
+LDH:   { opcode: 0x19, operation: "Load a halfword from memory into a register." }
+LDW:   { opcode: 0x1A, operation: "Load a word from memory into a register." }
+STB:   { opcode: 0x1B, operation: "Store the low byte of a register in memory." }
+STH:   { opcode: 0x1C, operation: "Store the low halfword of a register in memory." }
+STW:   { opcode: 0x1D, operation: "Store a full register in memory as a word." }
+CMP:   { opcode: 0x20, operation: "Compare two registers and update the condition flags." }
+BEQ:   { opcode: 0x21, operation: "Branch if the compared values were equal." }
+BNE:   { opcode: 0x22, operation: "Branch if the compared values were unequal." }
+BLT:   { opcode: 0x23, operation: "Branch if the first compared value was less than the second (signed)." }
+BGE:   { opcode: 0x24, operation: "Branch if the first compared value was greater than or equal to the second (signed)." }
+BLTU:  { opcode: 0x25, operation: "Branch if the first compared value was less than the second (unsigned)." }
+BGEU:  { opcode: 0x26, operation: "Branch if the first compared value was greater than or equal to the second (unsigned)." }
+CALL:  { opcode: 0x28, operation: "Save the return address in a register and jump to the target." }
+JMP:   { opcode: 0x29, operation: "Jump to the address held in a register." }
+HALT:  { opcode: 0x3F, operation: "Stop execution normally." }
