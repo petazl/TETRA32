@@ -3,6 +3,7 @@
 From the TETRA32 folder, build and run [the tests](tetra32_tests.cpp) in PowerShell:
 
 ```powershell
+cd 'C:\Users\petaz\Documents\TETRA32\TETRA32'
 g++ -std=c++17 -Wall -Wextra -Wpedantic -Werror tetra32_tests.cpp -o tetra32_tests.exe
 if ($LASTEXITCODE -eq 0) { .\tetra32_tests.exe }
 ```
